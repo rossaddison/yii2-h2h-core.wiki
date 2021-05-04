@@ -1,6 +1,7 @@
 Welcome to the yii2-h2h-core wiki!
 
-General Introduction
+General Introduction:
+
 Thank-you for taking an interest in this project. And thank-you to Yiisoft for relentless unpaid hours no doubt in providing a secure php framework. 
 
 The sole pupose of this project is to be a teaching aid, in understanding Yii2. It is also functional and is used in a Window Cleaning Business. Its functionality is hopefully simple. Create a daily clean or round by adding houses to it. Collect the cash, mark this against the clean, and if amounts are large, make out an invoice to an internally signed up online payer who will login, see the invoice owed, and pay through Braintree, Elavon, or Stripe or some other Payment Provider.  
