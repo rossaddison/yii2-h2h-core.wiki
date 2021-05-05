@@ -30,8 +30,8 @@ Over the next few days, as part of testing, I am going to be building a sample o
 
 To register an online payer:
 
-1. Make sure you create a new role: Online Payer which is used by the InvoicesController.
-2. Make sure you create a permission 'Make payment online' which is used by the Open and Paid action under the InvoicesController
+1. Make sure you create a new role: **Online Payer** which is used by the InvoicesController.
+2. Make sure you create a permission '**Make payment online**' which is used by the Open and Paid action under the InvoicesController
 3. Make sure you register a user under 'Invoicing' under 'Signup an Invoice Payer'.
-4. Assign the role Online Payer to the new user using the Admin menu.
+4. Assign the role **Online Payer** to the new user using the Admin menu.
 5. Under Revenue...House you will need to assign this new user to the Householder.
