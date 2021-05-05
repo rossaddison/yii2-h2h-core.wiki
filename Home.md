@@ -24,4 +24,11 @@ Hopefully some of this code will be useful to Invoiceplane developers, particula
 
 4th May 2021
 
-Over the next few days, as part of testing, I am going to be building a sample of data that can be used to demo the project. This will be stored in a separate folder under the frontend migrations so that users will have the choice of including ie. copying and pasting these migration files into the main migration folder. It has been my intention to keep the package data free from the outset since this more often than not exposes and therefore irons out careless bugs that I have included in the package, including integrity constraint violations, without intent of course.  
+Over the next few days, as part of testing, I am going to be building a sample of data that can be used to demo the project. This will be stored in a separate folder under the frontend migrations so that users will have the choice of including ie. copying and pasting these migration files into the main migration folder. It has been my intention to keep the package data free from the outset since this more often than not exposes and therefore irons out careless bugs that I have included in the package, including integrity constraint violations, without intent of course. 
+
+5th May 2021
+To register an online payer:
+1. Make sure you create a new role: Online Payer which is used by the InvoicesController.
+2. Make sure you create a permission 'Make payment online' which is used by the Open and Paid action under the InvoicesController
+3. Make sure you register a user under 'Invoicing' under 'Signup an Invoice Payer'.
+4. Assign the role Online Payer to the new user using the Admin menu.
