@@ -35,3 +35,5 @@ To register an online payer:
 3. Make sure you register a user under 'Invoicing' under 'Signup an Invoice Payer'.
 4. Assign the role **Online Payer** to the new user using the Admin menu.
 5. Under Revenue...House you will need to assign this new Online Payer user who will pay for the Householder.
+
+ 
